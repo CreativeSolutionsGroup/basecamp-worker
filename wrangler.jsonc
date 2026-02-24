@@ -12,6 +12,13 @@
 	},
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"kv_namespaces": [
+		{
+			"binding": "FORMS_WORKER",
+			"id": "d05621f5172647c1943ac5b234f5ff8c",
+      "remote": true
+		}
 	]
 	/**
 	 * Smart Placement
