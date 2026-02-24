@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "forms-worker",
+	"name": "basecamp-worker",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-02-24",
 	"observability": {
